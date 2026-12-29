@@ -11,7 +11,7 @@ A mat that holds a Kindle Paperwhite 7 (7th generation, DP75SDI) in a picture fr
 | `testfit-paperwhite7.stl` | 129.3 × 179.4 × 13.2 | Print first. A light version to check that your Kindle fits. |
 | `mat-paperwhite7.stl` | 136 × 186 × 14.1 | The full mat |
 
-The mat fits a 156 × 206 × 20 mm frame made for the Paperwhite 10 (MakerWorld model 3609308). The frame is not in this folder.
+The mat fits the 156 × 206 × 20 mm frame from [Kindle Paperwhite Smart Home Dashboard Frame](https://makerworld.com/en/models/3609308-kindle-paperwhite-smart-home-dashboard-frame) by DarkKeeper. The frame is not in this folder; get it from MakerWorld.
 
 ## Skådis hooks
 
@@ -36,3 +36,7 @@ python3 -m venv .venv
 ```
 
 `make_pw7_mat.py` reshapes a Paperwhite 10 mat, so it needs that file as `--src`.
+
+## Credits and license
+
+The mat and test-fit piece are adapted from the Paperwhite 10 mat in [Kindle Paperwhite Smart Home Dashboard Frame](https://makerworld.com/en/models/3609308-kindle-paperwhite-smart-home-dashboard-frame) by DarkKeeper, which is a remix of [Kindle 4 Wall Mount Frame](https://makerworld.com/en/models/3210271) by Moo Ideae. DarkKeeper's design is under the MakerWorld Exclusive License, so the repository's MIT license does not cover these two parts.

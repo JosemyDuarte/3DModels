@@ -19,4 +19,7 @@ Model folders use PascalCase, with no spaces or punctuation. Each one has a `REA
 
 ## License
 
-[MIT](LICENSE), except [PortafilterHolder](PortafilterHolder/), which is CC BY-NC-SA.
+[MIT](LICENSE), except for work based on other authors' designs:
+
+- [PortafilterHolder](PortafilterHolder/) is CC BY-NC-SA.
+- The mat and test-fit piece in [KindlePW7](KindlePW7/) are adapted from a design under the MakerWorld Exclusive License.
