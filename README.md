@@ -9,7 +9,7 @@ Parts for 3D printing. Each folder holds the print files, preview images and a R
 | [ContinuityCameraBenQHalo](ContinuityCameraBenQHalo/) | <img src="ContinuityCameraBenQHalo/output/png/screenbar_single_hook_isometric.png" width="240" alt="iPhone mount"> | iPhone Continuity Camera mount for the BenQ ScreenBar Halo 2 |
 | [DeskShelf](DeskShelf/) | <img src="DeskShelf/previews/1_assembly_from_seat.png" width="240" alt="Desk shelf legs"> | Clamp-on legs that turn a board into a desk shelf |
 | [KindlePW7](KindlePW7/) | <img src="KindlePW7/previews/mat.png" width="240" alt="Kindle mat"> | Mat for a Kindle Paperwhite 7 in a picture frame, and IKEA Skådis hooks to hang it |
-| [KVMMount](KVMMount/) | <img src="KVMMount/previews/brackets.png" width="240" alt="KVM brackets"> | Clamp-on brackets for a KVM switch |
+| [KVMMount](KVMMount/) | <img src="KVMMount/previews/in_place.png" width="240" alt="KVM mounted on a desk"> | Clamp-on brackets that hang a KVM switch from the desk edge |
 | [PortafilterHolder](PortafilterHolder/) | <img src="PortafilterHolder/previews/mag_5x1.7mm.png" width="240" alt="Portafilter holder"> | Magnetic holder for a 54 mm portafilter |
 | [RadiatorShelf](RadiatorShelf/) | <img src="RadiatorShelf/previews/brackets.png" width="240" alt="Radiator brackets"> | Brackets that rest a shelf on top of a radiator |
 
