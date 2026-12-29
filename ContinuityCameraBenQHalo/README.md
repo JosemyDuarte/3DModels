@@ -12,6 +12,12 @@ lower side clips fit over the monitor's 21 mm top edge with 11 mm retention
 legs. The phone channel is open at both ends for USB-C/Lightning access and is
 far below the rear camera area.
 
+![Isometric view](output/png/screenbar_single_hook_isometric.png)
+
+| Front | Side |
+| --- | --- |
+| ![Front view](output/png/screenbar_single_hook_front.png) | ![Side view](output/png/screenbar_single_hook_side.png) |
+
 ## Hardware and pads
 
 The optional M3 feature uses an ordinary captured M3 hex nut: no soldering
