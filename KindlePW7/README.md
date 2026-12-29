@@ -26,17 +26,6 @@ Each `all` file has everything for one orientation: a left hook, a right hook an
 | Portrait | `skadis-portrait-all.stl` | `skadis-portrait-left.stl`, `skadis-portrait-right.stl`, 2 × `skadis-foot.stl` |
 | Landscape | `skadis-landscape-all.stl` | `skadis-landscape-left.stl`, `skadis-landscape-right.stl`, 2 × `skadis-foot.stl` |
 
-## Rebuild
-
-```sh
-python3 -m venv .venv
-.venv/bin/pip install numpy trimesh manifold3d
-.venv/bin/python tools/make_skadis_hooks.py
-.venv/bin/python tools/make_pw7_mat.py --src mat-paperwhite10.stl --out mat-paperwhite7.stl --test-out testfit-paperwhite7.stl
-```
-
-`make_pw7_mat.py` reshapes a Paperwhite 10 mat, so it needs that file as `--src`.
-
 ## Credits and license
 
 The mat and test-fit piece are adapted from the Paperwhite 10 mat in [Kindle Paperwhite Smart Home Dashboard Frame](https://makerworld.com/en/models/3609308-kindle-paperwhite-smart-home-dashboard-frame) by DarkKeeper, which is a remix of [Kindle 4 Wall Mount Frame](https://makerworld.com/en/models/3210271) by Moo Ideae. DarkKeeper's design is under the MakerWorld Exclusive License, so the repository's MIT license does not cover these two parts.
